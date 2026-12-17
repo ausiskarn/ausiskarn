@@ -9,6 +9,5 @@ What I've built:
 - Voice Typing: a private, offline voice typing app for Windows
 - A content studio that produces posts, thumbnails and PDFs from one dashboard
 - An automation that finds and sizes images for websites from a URL
-- Video work: see my YouTube channel
 
 Open to freelance projects.
