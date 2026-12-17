@@ -1,20 +1,14 @@
+Hi, I'm Aashish.
 
-![Design and Development](https://github.com/ausiskarn/ausiskarn/blob/main/cc.png?raw=true)
+I build AI automation tools that solve real business problems, and I edit video.
 
-# Aashish karn
- I am a full stack developer and also in field of design. I really enjoy learning languages and frameworks like JavaScript and react, as well as node Js. I also like and enjoy wireframing, UI, UX and design in general.
+What I work with:
+- n8n workflows, Claude Code and AI automation
 
+What I've built:
+- Voice Typing: a private, offline voice typing app for Windows
+- A content studio that produces posts, thumbnails and PDFs from one dashboard
+- An automation that finds and sizes images for websites from a URL
+- Video work: see my YouTube channel
 
-
-#Skills:  React/JS / HTML / CSS/ Node js / Mongodb / Express Js / Markdown
-
-
-
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/ausiskarn)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/aashish-karn-67327125b/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/ausiskarn/)  
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ausiskarn)](https://github.com/anuraghazra/github-readme-stats)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ausiskarn&show_icons=true)  
-
-![GitHub streak stats](https://streak-stats.demolab.com/?user=ausiskarn)  
-
+Open to freelance projects.
