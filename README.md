@@ -13,4 +13,10 @@ What I've built:
 Open to freelance projects.
 ausiskarn@gmail.com
 
-YouTube: https://www.youtube.com/channel/UC8CqF1wYbbqiRPDPqwMD7Tg
+
+Social Media Handles
+linkedIn: https://www.linkedin.com/in/ausis/
+YouTube: https://www.youtube.com/@Acreates0
+X.com: https://x.com/acreates0
+Instagram: https://www.instagram.com/acreates0
+Facebook: https://www.facebook.com/acreates0
