@@ -11,3 +11,6 @@ What I've built:
 - An automation that finds and sizes images for websites from a URL
 
 Open to freelance projects.
+ausiskarn@gmail.com
+
+YouTube: https://www.youtube.com/channel/UC8CqF1wYbbqiRPDPqwMD7Tg
